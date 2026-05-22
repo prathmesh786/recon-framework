@@ -1,0 +1,12 @@
+# Nmap 7.95 scan initiated Thu May 21 07:40:03 2026 as: /usr/lib/nmap/nmap --privileged -iL localhost/scans/hosts.txt -T4 -p- -oN localhost/scans/nmap.txt
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.0000060s latency).
+Other addresses for localhost (not scanned): ::1
+Not shown: 65531 closed tcp ports (reset)
+PORT      STATE SERVICE
+3000/tcp  open  ppp
+8080/tcp  open  http-proxy
+37155/tcp open  unknown
+40065/tcp open  unknown
+
+# Nmap done at Thu May 21 07:40:04 2026 -- 1 IP address (1 host up) scanned in 1.05 seconds

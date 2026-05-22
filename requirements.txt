@@ -1,0 +1,8 @@
+subfinder
+assetfinder
+httpx
+gowitness
+whatweb
+nmap
+nuclei
+nikto
